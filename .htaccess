@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Keep SSL HTTP-01 validation (AutoSSL / Let's Encrypt) unobstructed
+    RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+
+    # Redirect all non-www (HTTP & HTTPS) requests to canonical https://www.gpinteriorvision.com/
+    RewriteCond %{HTTP_HOST} ^gpinteriorvision\.com\.?(:[0-9]+)?$ [NC]
+    RewriteRule ^ https://www.gpinteriorvision.com%{REQUEST_URI} [R=301,L]
+</IfModule>
