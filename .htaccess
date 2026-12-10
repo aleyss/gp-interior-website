@@ -8,3 +8,6 @@
     RewriteCond %{HTTP_HOST} ^gpinteriorvision\.com\.?(:[0-9]+)?$ [NC]
     RewriteRule ^ https://www.gpinteriorvision.com%{REQUEST_URI} [R=301,L]
 </IfModule>
+
+# Serve custom branded 404 page
+ErrorDocument 404 /404.html

@@ -26,6 +26,8 @@
     <meta name="twitter:description" content="GP Interior Vision offers false ceiling, flooring, granite work, painting, wardrobes, and kitchen interior services in Hyderabad with quality finishing.">
     <meta name="twitter:image" content="https://www.gpinteriorvision.com/images/about.jpeg">
 
+    <link rel="icon" type="image/jpeg" href="images/logo-300.jpeg">
+    <link rel="apple-touch-icon" href="images/logo-300.jpeg">
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,7 +48,7 @@
         "name": "GP Interior Vision",
         "inLanguage": "en",
         "publisher": {
-            "@id": "#organization"
+            "@id": "https://www.gpinteriorvision.com/#organization"
         }
     }
     </script>
@@ -56,19 +58,46 @@
     {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "@id": "#organization",
+        "@id": "https://www.gpinteriorvision.com/#organization",
         "name": "GP Interior Vision",
+        "url": "https://www.gpinteriorvision.com/",
+        "logo": "https://www.gpinteriorvision.com/images/logo.jpeg",
         "description": "GP Interior Vision is a professional interior and finishing works business based in Hyderabad.",
         "founder": {
             "@type": "Person",
             "name": "Pavan"
         },
         "email": "gpinteriorvision@gmail.com",
-        "telephone": "+919030979033",
+        "telephone": [
+            "+919030979033",
+            "+919030813563"
+        ],
+        "contactPoint": [
+            {
+                "@type": "ContactPoint",
+                "telephone": "+919030979033",
+                "contactType": "customer service",
+                "email": "gpinteriorvision@gmail.com",
+                "areaServed": {
+                    "@type": "City",
+                    "name": "Hyderabad"
+                }
+            },
+            {
+                "@type": "ContactPoint",
+                "telephone": "+919030813563",
+                "contactType": "customer service",
+                "areaServed": {
+                    "@type": "City",
+                    "name": "Hyderabad"
+                }
+            }
+        ],
         "address": {
             "@type": "PostalAddress",
             "addressLocality": "Hyderabad",
-            "addressRegion": "Telangana"
+            "addressRegion": "Telangana",
+            "addressCountry": "IN"
         },
         "areaServed": {
             "@type": "City",
@@ -82,17 +111,21 @@
     {
         "@context": "https://schema.org",
         "@type": "ItemList",
+        "@id": "https://www.gpinteriorvision.com/#services",
+        "url": "https://www.gpinteriorvision.com/#services",
         "name": "Our Professional Services",
+        "numberOfItems": 12,
         "itemListElement": [
             {
                 "@type": "ListItem",
                 "position": 1,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-false-ceiling",
                     "name": "False Ceiling",
                     "description": "Modern and elegant false ceiling designs with quality finishing for homes and offices.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -105,10 +138,11 @@
                 "position": 2,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-pvc-flooring",
                     "name": "PVC Flooring",
                     "description": "Durable and attractive PVC flooring solutions for different types of spaces.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -121,10 +155,11 @@
                 "position": 3,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-flooring-tiles",
                     "name": "Flooring & Tiles",
                     "description": "Professional flooring and tile installation with neat and precise finishing.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -137,10 +172,11 @@
                 "position": 4,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-painting",
                     "name": "Painting",
                     "description": "Interior and exterior painting services with smooth and clean finishing.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -153,10 +189,11 @@
                 "position": 5,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-wardrobes",
                     "name": "Wardrobes",
                     "description": "Customized wardrobe solutions designed according to your space and requirements.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -169,10 +206,11 @@
                 "position": 6,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-parking-tiles",
                     "name": "Parking Tiles",
                     "description": "Strong and durable tiles suitable for parking areas and outdoor spaces.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -185,10 +223,11 @@
                 "position": 7,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-bathroom-tiles",
                     "name": "Bathroom Tiles",
                     "description": "Stylish bathroom wall and floor tile installation with professional finishing.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -201,10 +240,11 @@
                 "position": 8,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-granite-work",
                     "name": "Granite Work",
                     "description": "Granite gate pillars, steps, window framing and other customized granite works.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -217,10 +257,11 @@
                 "position": 9,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-wall-tiles",
                     "name": "Wall Tiles",
                     "description": "Beautiful wall tile solutions for kitchens, bathrooms and other interior spaces.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -233,10 +274,11 @@
                 "position": 10,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-pooja-room",
                     "name": "Pooja Room",
                     "description": "Elegant pooja room finishing and customized interior work for peaceful spaces.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -249,10 +291,11 @@
                 "position": 11,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-kitchen-interiors",
                     "name": "Kitchen Interiors",
                     "description": "Functional and attractive kitchen interior solutions designed around your requirements.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
@@ -265,10 +308,11 @@
                 "position": 12,
                 "item": {
                     "@type": "Service",
+                    "@id": "https://www.gpinteriorvision.com/#service-interior-works",
                     "name": "Interior Works",
                     "description": "Complete interior and finishing solutions for homes, apartments and commercial spaces.",
                     "provider": {
-                        "@id": "#organization"
+                        "@id": "https://www.gpinteriorvision.com/#organization"
                     },
                     "areaServed": {
                         "@type": "City",
